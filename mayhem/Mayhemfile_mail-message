@@ -1,0 +1,9 @@
+project: savantenvs/treefrog-framework
+target: mail-message
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mail-message/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_mail_message
+    libfuzzer: true
+    timeout: 5

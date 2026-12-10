@@ -1,0 +1,4 @@
+<%#include <QDateTime> %>
+<html><body><%= controller()->name() %>
+<% for (auto &b : list) { %><p><%==$ b.title %></p><% } -%>
+<%# comment %></body></html>

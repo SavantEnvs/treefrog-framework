@@ -1,0 +1,15 @@
+POST /up HTTP/1.1
+Host: localhost
+Content-Type: multipart/form-data; boundary=XyZ
+Content-Length: 180
+
+--XyZ
+Content-Disposition: form-data; name="title"
+
+hello
+--XyZ
+Content-Disposition: form-data; name="file"; filename="a.txt"
+Content-Type: text/plain
+
+file body
+--XyZ--

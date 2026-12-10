@@ -1,0 +1,5 @@
+match /blog/:param 'blog#show'
+get /about 'pages#about'
+post /user/:params 'user.create'
+PUT /x/:param/edit 'x#edit'
+GET /blog/123

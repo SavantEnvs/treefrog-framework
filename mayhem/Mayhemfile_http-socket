@@ -1,0 +1,9 @@
+project: savantenvs/treefrog-framework
+target: http-socket
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http-socket/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_http_socket
+    libfuzzer: true
+    timeout: 5
