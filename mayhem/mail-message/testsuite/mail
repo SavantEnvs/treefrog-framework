@@ -1,0 +1,7 @@
+Subject: =?UTF-8?B?44GC44GE44GG?= test
+From: "Foo Bar" <foo@example.com>
+To: a@example.com, "B" <b@example.com>
+Cc: c@example.com
+Content-Type: text/plain; charset=UTF-8
+
+body text

@@ -1,0 +1,10 @@
+bnd
+--bnd
+Content-Disposition: form-data; name="a[]"
+
+1
+--bnd
+Content-Disposition: form-data; name="a[]"
+
+2
+--bnd--

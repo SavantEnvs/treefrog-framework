@@ -1,0 +1,9 @@
+project: savantenvs/treefrog-framework
+target: session-cookie
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/session-cookie/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_session_cookie
+    libfuzzer: true
+    timeout: 5

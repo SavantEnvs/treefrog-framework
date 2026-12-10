@@ -1,0 +1,5 @@
+GET /blog/index?id=10&name=%E3%81%82+b HTTP/1.1
+Host: localhost
+Cookie: a=1; b="two"; TFSESSION=abc
+X-Forwarded-For: 10.0.0.1
+

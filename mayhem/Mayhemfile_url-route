@@ -1,0 +1,9 @@
+project: savantenvs/treefrog-framework
+target: url-route
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/url-route/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_url_route
+    libfuzzer: true
+    timeout: 5
